@@ -60,16 +60,16 @@ equation
           {110,-60}}, color={0,0,127}));
   annotation (Icon(graphics={        Text(
           extent={{-100,-40},{-60,-80}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="v"),   Text(
           extent={{60,-40},{100,-80}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="x"),           Text(
           extent={{60,80},{100,40}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="z"),   Text(
           extent={{-100,80},{-20,40}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="inc")}), Documentation(info="<html>
 <p>
 Calculates accumulated horizontal x-position and vertical z-position along the track from speed and inclination.

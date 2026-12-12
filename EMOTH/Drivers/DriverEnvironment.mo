@@ -12,7 +12,8 @@ model DriverEnvironment "Interface to driver"
         extent={{-20,-20},{20,20}},
         rotation=90,
         origin={-100,0})));
-  Components.RecuperationController recuperationController(final useRecuperation=useRecuperation, final
+  Components.RecuperationController recuperationController(final useRecuperation=useRecuperation,
+                                                                                                  final
       SoCLo=SoCLo)
     annotation (Placement(transformation(extent={{-10,-10},{10,10}})));
   Modelica.Blocks.Logical.Hysteresis forwardDetection(

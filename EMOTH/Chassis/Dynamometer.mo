@@ -10,25 +10,29 @@ model Dynamometer "Chassis dynamometer"
     annotation (Placement(transformation(extent={{-140,-80},{-120,-60}})));
   parameter Modelica.Units.SI.Force FRoll=dynamometerData.cr*vehicleData.m*g_n
     "Constant rolling reistance";
-  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_1(final
+  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_1(
+                                                                        final
       radius=vehicleData.rFront)
     annotation (Placement(transformation(
         extent={{-10,-10},{10,10}},
         rotation=0,
         origin={-50,-70})));
-  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_2(final
+  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_2(
+                                                                        final
       radius=vehicleData.rFront)
     annotation (Placement(transformation(
         extent={{10,-10},{-10,10}},
         rotation=180,
         origin={-50,70})));
-  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_3(final
+  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_3(
+                                                                        final
       radius=vehicleData.rRear)
     annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=180,
         origin={50,-70})));
-  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_4(final
+  Modelica.Mechanics.Translational.Components.IdealRollingWheel wheel_4(
+                                                                        final
       radius=vehicleData.rRear)
     annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},

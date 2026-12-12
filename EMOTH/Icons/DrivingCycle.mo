@@ -1,7 +1,6 @@
 within EMOTH.Icons;
 partial model DrivingCycle "Basic graphical layout of driving cycle"
 
-
   annotation (Icon(graphics={   Rectangle(
         extent={{-100,-100},{100,100}},
         lineColor={0,0,127},
@@ -13,5 +12,5 @@ partial model DrivingCycle "Basic graphical layout of driving cycle"
           thickness=0.5),               Text(
         extent={{-140,-60},{140,-100}},
         textString="%name",
-        lineColor={0,0,255})}));
+        textColor={0,0,255})}));
 end DrivingCycle;

@@ -71,7 +71,7 @@ partial block Track "Basic graphical layout of track"
                                         Text(
         extent={{-140,-60},{140,-100}},
         textString="%name",
-        lineColor={0,0,255})}),
+        textColor={0,0,255})}),
   Documentation(info="<html>
 </html>"));
 end Track;

@@ -9,7 +9,8 @@ model Differential "Simple model of a differential"
   Modelica.Mechanics.Rotational.Interfaces.Flange_b flange_b2
     "driven flange 2 (right)"
     annotation (Placement(transformation(extent={{90,-10},{110,10}})));
-  Modelica.Mechanics.Rotational.Components.IdealPlanetary idealPlanetary(final
+  Modelica.Mechanics.Rotational.Components.IdealPlanetary idealPlanetary(
+                                                                         final
       ratio=-2) annotation (Placement(transformation(
         extent={{-10,-10},{10,10}},
         rotation=270,
@@ -34,9 +35,7 @@ equation
           fillPattern=FillPattern.Sphere),
         Text(
           extent={{-100,100},{100,60}},
-          lineColor={0,0,0},
-          fillPattern=FillPattern.VerticalCylinder,
-          fillColor={135,135,135},
+          textColor={0,0,0},
           textString="%name"),
         Rectangle(
           extent={{-10,-58},{10,-100}},
@@ -55,11 +54,11 @@ equation
           fillColor={135,135,135}),
         Text(
           extent={{-100,-20},{-80,-40}},
-          lineColor={0,0,0},
+          textColor={0,0,0},
           textString="1"),
         Text(
           extent={{80,-20},{100,-40}},
-          lineColor={0,0,0},
+          textColor={0,0,0},
           textString="2")}),          Diagram(coordinateSystem(
           preserveAspectRatio=false)),
     Documentation(info="<html>

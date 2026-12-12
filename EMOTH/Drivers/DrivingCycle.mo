@@ -37,24 +37,38 @@ protected
     or cycle==CycleType.UDC or cycle==CycleType.EUDC or cycle==CycleType.NEDC or cycle==CycleType.WLTC
     or cycle==CycleType.CADCU or cycle==CycleType.CADCR or cycle==CycleType.CADCM130 or cycle==CycleType.CADCM150
     or cycle==CycleType.CADC130 or cycle==CycleType.CADC150 then 1/3.6
-    elseif (cycle==CycleType.Table and speedConversion==SpeedConversion.mph) or cycle==CycleType.FTP75 then 1.609344/3.6
-    else 1;
+     elseif
+           (cycle==CycleType.Table and speedConversion==SpeedConversion.mph) or cycle==CycleType.FTP75 then 1.609344/3.6
+     else
+         1;
   final parameter Boolean internalTableOnFile=
     if cycle==CycleType.Table then tableOnFile else true;
   final parameter String internalTableName=
     if cycle==CycleType.Table then tableName
-    elseif cycle==CycleType.UDC then "UDC"
-    elseif cycle==CycleType.EUDC then "EUDC"
-    elseif cycle==CycleType.NEDC then "NEDC"
-    elseif cycle==CycleType.WLTC then "WLTC_class3"
-    elseif cycle==CycleType.FTP75 then "FTP75"
-    elseif cycle==CycleType.CADCU then "CADCU"
-    elseif cycle==CycleType.CADCR then "CADCR"
-    elseif cycle==CycleType.CADCM130 then "CADCM130"
-    elseif cycle==CycleType.CADCM150 then "CADCM150"
-    elseif cycle==CycleType.CADC130 then "CADC130"
-    elseif cycle==CycleType.CADC150 then "CADC150"
-    else "NoName";
+     elseif
+           cycle==CycleType.UDC then "UDC"
+     elseif
+           cycle==CycleType.EUDC then "EUDC"
+     elseif
+           cycle==CycleType.NEDC then "NEDC"
+     elseif
+           cycle==CycleType.WLTC then "WLTC_class3"
+     elseif
+           cycle==CycleType.FTP75 then "FTP75"
+     elseif
+           cycle==CycleType.CADCU then "CADCU"
+     elseif
+           cycle==CycleType.CADCR then "CADCR"
+     elseif
+           cycle==CycleType.CADCM130 then "CADCM130"
+     elseif
+           cycle==CycleType.CADCM150 then "CADCM150"
+     elseif
+           cycle==CycleType.CADC130 then "CADC130"
+     elseif
+           cycle==CycleType.CADC150 then "CADC150"
+     else
+         "NoName";
   constant String fileNames[:]={
     Modelica.Utilities.Files.loadResource("modelica://EMOTH/Resources/DrivingCycles/NEDC.txt"),
     Modelica.Utilities.Files.loadResource("modelica://EMOTH/Resources/DrivingCycles/WLTC.txt"),
@@ -62,13 +76,18 @@ protected
     Modelica.Utilities.Files.loadResource("modelica://EMOTH/Resources/DrivingCycles/CADC.txt")};
   final parameter String internalFileName=
     if cycle==CycleType.Table then fileName
-    elseif cycle==CycleType.UDC or cycle==CycleType.EUDC or cycle==CycleType.NEDC then fileNames[1]
-    elseif cycle==CycleType.WLTC then fileNames[2]
-    elseif cycle==CycleType.FTP75 then fileNames[3]
-    elseif cycle==CycleType.CADCU or cycle==CycleType.CADCR
+     elseif
+           cycle==CycleType.UDC or cycle==CycleType.EUDC or cycle==CycleType.NEDC then fileNames[1]
+     elseif
+           cycle==CycleType.WLTC then fileNames[2]
+     elseif
+           cycle==CycleType.FTP75 then fileNames[3]
+     elseif
+           cycle==CycleType.CADCU or cycle==CycleType.CADCR
         or cycle==CycleType.CADCM130 or cycle==CycleType.CADCM150
         or cycle==CycleType.CADC130 or cycle==CycleType.CADC150 then fileNames[4]
-    else "NoName";
+     else
+         "NoName";
 public
   Modelica.Blocks.Math.Gain from_kmh(final k=conversionFactor)
     annotation (Placement(transformation(extent={{40,-10},{60,10}})));

@@ -57,9 +57,7 @@ This signal is split into the throttle and the brake signal.
 </html>"), Icon(graphics={
         Text(
           extent={{-100,-60},{100,-100}},
-          lineColor={0,0,255},
-          fillColor={255,255,0},
-          fillPattern=FillPattern.Solid,
+          textColor={0,0,255},
           textString="%name"), Polygon(
           points={{-18,-5},{0,-19},{18,-5},{8,-5},{8,19},{-8,19},{-8,-5},{-18,-5}},
           lineColor={0,0,0},

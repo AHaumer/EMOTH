@@ -85,20 +85,20 @@ equation
     Icon(coordinateSystem(preserveAspectRatio=true, extent={{-100,-100},{100,100}}), graphics={
       Line(points = {{0,-70},{0,-100}}, color = {0,0,255}),
       Line(points = {{-100,0},{100,0}}, color = {0,0,255}),
-      Text(lineColor = {0,0,255}, extent = {{-150,120},{150,160}}, textString = "%name"),
+      Text(textColor = {0,0,255}, extent = {{-150,120},{150,160}}, textString = "%name"),
       Line(points = {{0,70},{0,40}}),
       Text(extent = {{-29,-70},{30,-11}}, textString = "P"),
         Text(
           extent={{-10,100},{10,80}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="I"),
         Text(
           extent={{50,100},{70,80}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="P"),
         Text(
           extent={{-70,100},{-50,80}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="V")}),
     Documentation(info="<html>
 <p>This power sensor measures instantaneous electrical power of a singlephase system and has a separated voltage and current path. The pins of the voltage path are pv and nv, the pins of the current path are pc and nc. The internal resistance of the current path is zero, the internal resistance of the voltage path is infinite.</p>

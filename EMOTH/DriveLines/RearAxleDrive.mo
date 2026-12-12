@@ -46,7 +46,8 @@ model RearAxleDrive
   Modelica.Thermal.HeatTransfer.Interfaces.HeatPort_a heatPort if includeHeatPort
     "Conditional port for exhaust heat flow"
     annotation (Placement(transformation(extent={{-110,-70},{-90,-50}})));
- Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(final
+ Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(
+                                                                         final
       T=293.15) if not includeHeatPort annotation (Placement(transformation(
         extent={{-6,-6},{6,6}},
         rotation=90,

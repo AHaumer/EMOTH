@@ -26,9 +26,7 @@ partial model EnergyStorage
           fillPattern=FillPattern.Sphere),
         Text(
           extent={{-100,-60},{100,-100}},
-          lineColor={0,0,255},
-          fillColor={255,255,0},
-          fillPattern=FillPattern.Solid,
+          textColor={0,0,255},
           textString="%name"),
         Ellipse(
           extent={{-20,70},{20,50}},

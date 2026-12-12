@@ -49,18 +49,18 @@ in an ideal way and provides the results as output signals <b>s</b>, <b>v</b>, <
                                   Line(points={{-70,0},{-90,0}}, color={0,0,
           0}),Line(points={{70,0},{90,0}}),                        Text(
               extent={{-100,-60},{-60,-100}},
-              lineColor={0,0,0},
+              textColor={0,0,0},
           textString="P"),                                         Text(
               extent={{-60,-60},{-20,-100}},
-              lineColor={0,0,0},
+              textColor={0,0,0},
           textString="tau"),                                       Text(
               extent={{-20,-60},{20,-100}},
-              lineColor={0,0,0},
+              textColor={0,0,0},
           textString="phi"),                                       Text(
               extent={{20,-60},{60,-100}},
-              lineColor={0,0,0},
+              textColor={0,0,0},
           textString="w"),                                         Text(
               extent={{60,-60},{100,-100}},
-              lineColor={0,0,0},
+              textColor={0,0,0},
           textString="a")}));
 end RotationalMultiSensor;

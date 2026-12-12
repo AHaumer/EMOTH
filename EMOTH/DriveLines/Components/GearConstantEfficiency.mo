@@ -44,8 +44,11 @@ equation
   tau_a*ratio + tau_b = tau_f*ratio;
   p_a + p_b = lossPower;
   eff = if noEvent((abs(p_a) - abs(p_b))>eps) then -p_b/p_a elseif noEvent((abs(p_b) - abs(p_a))>eps) then -p_a/p_b else 1;
-  annotation(Icon(coordinateSystem(preserveAspectRatio = false), graphics={  Text(extent = {{-100, 120}, {100, 100}}, lineColor = {28, 108, 200}, textString = "%name"), Polygon(fillColor = {191, 0, 0}, pattern = LinePattern.None,
-            fillPattern =                                                                                                    FillPattern.Solid, points = {{-50, 40}, {-70, 40}, {-70, 80}, {-60, 80}, {-80, 100}, {-100, 80}, {-90, 80}, {-90, 20}, {-50, 20}, {-50, 40}}, lineColor = {191, 0, 0})}), Diagram(coordinateSystem(preserveAspectRatio = false)), Documentation(info = "<html>
+  annotation(Icon(coordinateSystem(preserveAspectRatio = false), graphics={
+    Text(extent = {{-100, 120}, {100, 100}}, textColor = {28, 108, 200}, textString = "%name"),
+    Polygon(fillColor = {191, 0, 0}, pattern = LinePattern.None, fillPattern = FillPattern.Solid,
+      points = {{-50, 40}, {-70, 40}, {-70, 80}, {-60, 80}, {-80, 100}, {-100, 80}, {-90, 80}, {-90, 20}, {-50, 20}, {-50, 40}},
+      lineColor = {191, 0, 0})}), Diagram(coordinateSystem(preserveAspectRatio = false)), Documentation(info = "<html>
 <p>
 This is a simple model of a gearbox with constant efficiency without inertia.<br>
 The relationship between torque at flange_a and flange_b is different depending on whether flange_a or flange_b is driving. 

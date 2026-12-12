@@ -42,7 +42,8 @@ model GenericDrive "Generic drive without losses"
     final fileName=driveData.fileName,
     final tableSpeed_rpm=driveData.tableSpeed_rpm)
     annotation (Placement(transformation(extent={{40,30},{20,50}})));
-  Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(final
+  Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(
+                                                                          final
       T=293.15) if not includeHeatPort annotation (Placement(transformation(
         extent={{-6,-6},{6,6}},
         rotation=90,

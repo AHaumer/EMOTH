@@ -6,25 +6,29 @@ model Brakes4wheels "Simple brake model 4 wheels"
     annotation(Evaluate=true, HideResult=true, choices(checkBox=true));
   parameter EMOTH.ParameterRecords.Vehicles.VehicleData vehicleData
     annotation (Placement(transformation(extent={{60,-10},{80,10}})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_1(final cgeo=2, final
+  Modelica.Mechanics.Rotational.Components.Brake brake_1(final cgeo=2,
+                                                                       final
       fn_max=vehicleData.tauBrakeFront/2)
                          annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=90,
         origin={-60,-40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_2(final cgeo=2, final
+  Modelica.Mechanics.Rotational.Components.Brake brake_2(final cgeo=2,
+                                                                       final
       fn_max=vehicleData.tauBrakeFront/2)
                          annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=90,
         origin={-60,40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_3(final cgeo=2, final
+  Modelica.Mechanics.Rotational.Components.Brake brake_3(final cgeo=2,
+                                                                       final
       fn_max=vehicleData.tauBrakeRear/2)
                         annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=270,
         origin={60,-40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_4(final cgeo=2, final
+  Modelica.Mechanics.Rotational.Components.Brake brake_4(final cgeo=2,
+                                                                       final
       fn_max=vehicleData.tauBrakeRear/2)
                         annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
@@ -57,7 +61,8 @@ model Brakes4wheels "Simple brake model 4 wheels"
   Modelica.Thermal.HeatTransfer.Interfaces.HeatPort_a heatPort if includeHeatPort
     "Conditional port for exhaust heat flow"
     annotation (Placement(transformation(extent={{-110,-70},{-90,-50}})));
-  Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(final
+  Modelica.Thermal.HeatTransfer.Sources.FixedTemperature fixedTemperature(
+                                                                          final
       T=293.15) if not includeHeatPort annotation (Placement(transformation(
         extent={{-6,-6},{6,6}},
         rotation=90,

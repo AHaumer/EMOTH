@@ -25,7 +25,7 @@ record SingleTrackData "Singla data of a track"
   annotation (defaultComponentPrefixes="parameter",
     Icon(graphics={Text(
           extent={{-100,50},{100,0}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="trackData")}),
     Documentation(info="<html>
 <p>

@@ -23,10 +23,10 @@ record BatteryData "Battery parameters"
   annotation(defaultComponentPrefixes="parameter", defaultComponentName="batteryData",
     Icon(graphics={Text(
           extent={{-100,50},{100,0}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="battery"),                                  Text(
           extent={{-100,-50},{100,-100}},
-          lineColor={28,108,200},
+          textColor={28,108,200},
           textString="%DataName")}),
     Documentation(info="<html>
 <p>This parameter record summarizes the parameters of a battery.</p>
