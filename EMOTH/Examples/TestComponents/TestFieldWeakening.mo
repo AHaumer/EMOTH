@@ -21,7 +21,7 @@ equation
     annotation (Line(points={{-29,0},{-29,0},{-12,0}}, color={0,0,127}));
   connect(w.y, fieldWeakening.w)
     annotation (Line(points={{-19,-30},{0,-30},{0,-12}}, color={0,0,127}));
-  annotation (experiment(Interval=0.0001), Documentation(info="<html>
+  annotation (experiment(StopTime=1.0, Interval=0.0001), Documentation(info="<html>
 <p>
 Testing the <a href=\"modelica://EMOTH.ElectricDrives.Components.FieldWeakening\">field weakening block</a>.
 </p>

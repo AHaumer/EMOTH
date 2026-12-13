@@ -66,7 +66,7 @@ equation
           {-60,0},{-60,44},{-52,44}}, color={0,0,127}));
   connect(const.y, variableEfficiency.tau) annotation (Line(points={{-69,60},{-60,
           60},{-60,56},{-52,56}}, color={0,0,127}));
-  annotation (experiment(Interval=0.0001), Documentation(info="<html>
+  annotation (experiment(StopTime=1.0, Interval=0.0001), Documentation(info="<html>
 <p>
 Testing an <a href=\"modelica://EMOTH.ElectricDrives.Components.IdealPowerConverter\">ideal power converter</a>.
 </p>
