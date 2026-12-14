@@ -4,7 +4,6 @@ package Components "Driver components"
 
   type LinearEnergyConsumption = Real (final quantity="LinearEnergyConsumption",
         final unit="kW.h/km") "Energy consumption per distance";
-
 annotation (Documentation(info="<html>
 <p>
 Components for driver models and driving cycles.
