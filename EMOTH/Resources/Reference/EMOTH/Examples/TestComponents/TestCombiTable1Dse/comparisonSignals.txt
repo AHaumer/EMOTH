@@ -1,0 +1,2 @@
+Time
+combiTable1Dse.y[1]

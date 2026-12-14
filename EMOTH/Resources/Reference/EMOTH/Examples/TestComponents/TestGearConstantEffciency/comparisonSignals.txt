@@ -1,0 +1,3 @@
+Time
+rotationalMultiSensor_a.power
+rotationalMultiSensor_b.power

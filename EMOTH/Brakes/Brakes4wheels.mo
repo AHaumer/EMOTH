@@ -6,31 +6,27 @@ model Brakes4wheels "Simple brake model 4 wheels"
     annotation(Evaluate=true, HideResult=true, choices(checkBox=true));
   parameter EMOTH.ParameterRecords.Vehicles.VehicleData vehicleData
     annotation (Placement(transformation(extent={{60,-10},{80,10}})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_1(final cgeo=2,
+  Components.SmoothBrake                         brake_1(final cgeo=2,
                                                                        final
       fn_max=vehicleData.tauBrakeFront/2)
                          annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=90,
         origin={-60,-40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_2(final cgeo=2,
-                                                                       final
-      fn_max=vehicleData.tauBrakeFront/2)
-                         annotation (Placement(transformation(
+  Components.SmoothBrake brake_2(final cgeo=2, final fn_max=vehicleData.tauBrakeFront
+        /2) annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=90,
         origin={-60,40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_3(final cgeo=2,
+  Components.SmoothBrake                         brake_3(final cgeo=2,
                                                                        final
       fn_max=vehicleData.tauBrakeRear/2)
                         annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=270,
         origin={60,-40})));
-  Modelica.Mechanics.Rotational.Components.Brake brake_4(final cgeo=2,
-                                                                       final
-      fn_max=vehicleData.tauBrakeRear/2)
-                        annotation (Placement(transformation(
+  Components.SmoothBrake brake_4(final cgeo=2, final fn_max=vehicleData.tauBrakeRear
+        /2) annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=270,
         origin={60,40})));
@@ -102,8 +98,7 @@ equation
   connect(rotationalMultiSensor_4.flange_b, wheelHub_4.flange) annotation (Line(
         points={{60,80},{60,100.05},{59.95,100.05}}, color={0,0,0}));
   connect(brake_4.flange_a, rotationalMultiSensor_4.flange_a)
-    annotation (Line(points={{60,50},{60,56},{60,60}},
-                                               color={0,0,0}));
+    annotation (Line(points={{60,50},{60,56},{60,60}}, color={0,0,0}));
   connect(simpleController.brakesBus, brakesBus) annotation (Line(
       points={{-10,0},{-100,0}},
       color={255,204,51},

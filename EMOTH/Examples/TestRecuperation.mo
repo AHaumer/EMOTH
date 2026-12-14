@@ -33,8 +33,7 @@ equation
   annotation (
     experiment(
       StopTime=86400,
-      Interval=0.1,
-      __Dymola_Algorithm="Dassl"),
+      Interval=0.1),
     Documentation(info="<html>
 <p>
 A full electric vehicle is driven along a track by a <a href=\"modelica://EMOTH.Drivers.CruiseControl\">cruise control</a> device, 

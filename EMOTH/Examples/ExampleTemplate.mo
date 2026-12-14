@@ -86,8 +86,7 @@ equation
   annotation (
     experiment(
       StopTime=86400,
-      Interval=0.1,
-      __Dymola_Algorithm="Dassl"),
+      Interval=0.1),
     Documentation(info="<html>
 <p>
 Example template for a full electric vehicle. 
