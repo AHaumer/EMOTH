@@ -2,7 +2,8 @@ within ;
 package EMOTH "Electric Mobility OTH"
   extends Modelica.Icons.Package;
 
-  annotation (version="2.0.0", versionDate="2026-12-14",
+  annotation (version="2.x.x dev", 
+    versionDate="2026-xx-xx",
     uses(Modelica(version="4.1.0"),
       VehicleInterfaces(version="2.0.2")),
     preferredView="info", Documentation(info="<html>
