@@ -15,7 +15,7 @@ expandable connector DriverInterface "Bus interface to driver"
   Modelica.Units.SI.Voltage vDC "DC voltage";
   Modelica.Units.SI.Current iDC "DC current";
   Modelica.Units.SI.Power pDC "DC power";
-  EMOTH.Drivers.Components.LinearEnergyConsumption Eav "Average energy consumption per distance";
+  EMOTH.Drivers.Components.EnergyConsumption_kWh_km Eav "Average energy consumption per distance";
   annotation (Documentation(info="<html>
 <p>
 Bus to exchange signals between <a href=\"modelica://EMOTH.Drivers.DrivingCycle\">driving cycle</a>, <a href=\"modelica://EMOTH.Drivers.Driver\">driver</a> and 

@@ -2,7 +2,7 @@ within EMOTH.Drivers.Components;
 function from_kWh_km
   "Convert from kilo watt hour / kilometer to joule/meter"
   extends Modelica.Units.Icons.Conversion;
-  input EnergyConsumption_kWh_km kWh_per_km "Value in kWh(km";
+  input EnergyConsumption_kWh_km kWh_per_km "Value in kWh/km";
   output LinearEnergyConsumption J_per_m "Value in J/m";
 algorithm
   J_per_m := kWh_per_km*3600;
