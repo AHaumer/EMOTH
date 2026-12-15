@@ -6,27 +6,37 @@ model Brakes4wheels "Simple brake model 4 wheels"
     annotation(Evaluate=true, HideResult=true, choices(checkBox=true));
   parameter EMOTH.ParameterRecords.Vehicles.VehicleData vehicleData
     annotation (Placement(transformation(extent={{60,-10},{80,10}})));
-  Components.SmoothBrake                         brake_1(final cgeo=2,
+  Components.SmoothBrake                         brake_1(
+    final cgeo=vehicleData.cgeoFront,
                                                                        final
-      fn_max=vehicleData.fn_maxFront/2)
+      fn_max=vehicleData.fn_maxFront/2,
+    mu=vehicleData.muFront)
                          annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=90,
         origin={-60,-40})));
-  Components.SmoothBrake brake_2(final cgeo=2, final fn_max=vehicleData.fn_maxFront
-        /2) annotation (Placement(transformation(
+  Components.SmoothBrake brake_2(
+    final cgeo=vehicleData.cgeoFront,          final fn_max=vehicleData.fn_maxFront
+        /2,
+    mu=vehicleData.muFront)
+            annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=90,
         origin={-60,40})));
-  Components.SmoothBrake                         brake_3(final cgeo=2,
+  Components.SmoothBrake                         brake_3(
+    final cgeo=vehicleData.cgeoRear,
                                                                        final
-      fn_max=vehicleData.fn_maxRear/2)
+      fn_max=vehicleData.fn_maxRear/2,
+    mu=vehicleData.muRear)
                         annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=270,
         origin={60,-40})));
-  Components.SmoothBrake brake_4(final cgeo=2, final fn_max=vehicleData.fn_maxRear
-        /2) annotation (Placement(transformation(
+  Components.SmoothBrake brake_4(
+    final cgeo=vehicleData.cgeoRear,           final fn_max=vehicleData.fn_maxRear
+        /2,
+    mu=vehicleData.muRear)
+            annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=270,
         origin={60,40})));
