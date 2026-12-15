@@ -85,12 +85,13 @@ equation
       thickness=0.5));
   connect(integratorEnergy.y, batteryBus.EDC) annotation (Line(points={{-71,0},
           {-100.05,0},{-100.05,0.05}}, color={0,0,127}));
-  connect(heatFlowSensor.Q_flow, batteryBus.Losses) annotation (Line(points={{-20,-59},{-20,-50},{-80,-50},{-80,0.05},{-100.05,0.05}},
+  connect(heatFlowSensor.Q_flow, batteryBus.Losses) annotation (Line(points={{-20,-59},
+          {-20,-50},{-90,-50},{-90,0.05},{-100.05,0.05}},
                                                                color={0,0,127}));
   connect(integratorCharge.y, gain.u) annotation (Line(points={{-21,0},{-30,0},
           {-30,-30},{-48,-30}},color={0,0,127}));
-  connect(gain.y, batteryBus.SoC) annotation (Line(points={{-71,-30},{-80,-30},{
-          -80,0.05},{-100.05,0.05}}, color={0,0,127}));
+  connect(gain.y, batteryBus.SoC) annotation (Line(points={{-71,-30},{-80,-30},
+          {-80,0.05},{-100.05,0.05}},color={0,0,127}));
   connect(pin_n, voltageSource.n) annotation (Line(points={{-60,100},{-60,100},
           {-60,80},{-40,80}}, color={0,0,255}));
   connect(voltageSource.p, resistor.p)

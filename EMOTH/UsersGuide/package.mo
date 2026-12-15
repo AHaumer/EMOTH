@@ -2,9 +2,6 @@ within EMOTH;
 package UsersGuide "User's Guide"
   extends Modelica.Icons.Information;
 
-
-
-
   annotation (DocumentationClass=true, Documentation(info="<html>
 <p>
 The Electric Mobility library provides models for electric vehicle models based on standard interface definitions of the open source <a href=\"modelica://VehicleInterfaces\">Vehicle Interface library</a>.

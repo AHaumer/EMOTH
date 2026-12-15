@@ -8,24 +8,24 @@ model Brakes4wheels "Simple brake model 4 wheels"
     annotation (Placement(transformation(extent={{60,-10},{80,10}})));
   Components.SmoothBrake                         brake_1(final cgeo=2,
                                                                        final
-      fn_max=vehicleData.tauBrakeFront/2)
+      fn_max=vehicleData.fn_maxFront/2)
                          annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=90,
         origin={-60,-40})));
-  Components.SmoothBrake brake_2(final cgeo=2, final fn_max=vehicleData.tauBrakeFront
+  Components.SmoothBrake brake_2(final cgeo=2, final fn_max=vehicleData.fn_maxFront
         /2) annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=90,
         origin={-60,40})));
   Components.SmoothBrake                         brake_3(final cgeo=2,
                                                                        final
-      fn_max=vehicleData.tauBrakeRear/2)
+      fn_max=vehicleData.fn_maxRear/2)
                         annotation (Placement(transformation(
         extent={{10,10},{-10,-10}},
         rotation=270,
         origin={60,-40})));
-  Components.SmoothBrake brake_4(final cgeo=2, final fn_max=vehicleData.tauBrakeRear
+  Components.SmoothBrake brake_4(final cgeo=2, final fn_max=vehicleData.fn_maxRear
         /2) annotation (Placement(transformation(
         extent={{-10,10},{10,-10}},
         rotation=270,

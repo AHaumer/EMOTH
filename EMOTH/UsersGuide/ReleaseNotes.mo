@@ -10,6 +10,12 @@ class ReleaseNotes "Release notes"
 <li>Voltage dependent drive torque limit</li>
 </ul>
 
+<h5>Version 2.1.0, 2026-xx-xx</h5>
+<ul>
+<li>Fixed a bug in brake data (braking force - braking torque - normal force)</li>
+<li>Clarified the units of energy consumption (W.s/m - kW.h/km)</li>
+</ul>
+
 <h5>Version 2.0.0, 2026-12-14</h5>
 <ul>
 <li>Upgraded to MSL 4.1.0 and VehicleInterfaces 2.0.2</li>

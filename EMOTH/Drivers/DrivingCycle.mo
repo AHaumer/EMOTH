@@ -37,37 +37,37 @@ protected
     or cycle==CycleType.UDC or cycle==CycleType.EUDC or cycle==CycleType.NEDC or cycle==CycleType.WLTC
     or cycle==CycleType.CADCU or cycle==CycleType.CADCR or cycle==CycleType.CADCM130 or cycle==CycleType.CADCM150
     or cycle==CycleType.CADC130 or cycle==CycleType.CADC150 then 1/3.6
-        elseif
+           elseif
            (cycle==CycleType.Table and speedConversion==SpeedConversion.mph) or cycle==CycleType.FTP75 then 1.609344/3.6
-        else
+           else
          1;
   final parameter Boolean internalTableOnFile=
     if cycle==CycleType.Table then tableOnFile else true;
   final parameter String internalTableName=
     if cycle==CycleType.Table then tableName
-        elseif
+           elseif
            cycle==CycleType.UDC then "UDC"
-        elseif
+           elseif
            cycle==CycleType.EUDC then "EUDC"
-        elseif
+           elseif
            cycle==CycleType.NEDC then "NEDC"
-        elseif
+           elseif
            cycle==CycleType.WLTC then "WLTC_class3"
-        elseif
+           elseif
            cycle==CycleType.FTP75 then "FTP75"
-        elseif
+           elseif
            cycle==CycleType.CADCU then "CADCU"
-        elseif
+           elseif
            cycle==CycleType.CADCR then "CADCR"
-        elseif
+           elseif
            cycle==CycleType.CADCM130 then "CADCM130"
-        elseif
+           elseif
            cycle==CycleType.CADCM150 then "CADCM150"
-        elseif
+           elseif
            cycle==CycleType.CADC130 then "CADC130"
-        elseif
+           elseif
            cycle==CycleType.CADC150 then "CADC150"
-        else
+           else
          "NoName";
   final parameter String fileNames[:]={
     Modelica.Utilities.Files.loadResource("modelica://EMOTH/Resources/DrivingCycles/NEDC.txt"),
@@ -76,17 +76,17 @@ protected
     Modelica.Utilities.Files.loadResource("modelica://EMOTH/Resources/DrivingCycles/CADC.txt")};
   final parameter String internalFileName=
     if cycle==CycleType.Table then fileName
-        elseif
+           elseif
            cycle==CycleType.UDC or cycle==CycleType.EUDC or cycle==CycleType.NEDC then fileNames[1]
-        elseif
+           elseif
            cycle==CycleType.WLTC then fileNames[2]
-        elseif
+           elseif
            cycle==CycleType.FTP75 then fileNames[3]
-        elseif
+           elseif
            cycle==CycleType.CADCU or cycle==CycleType.CADCR
         or cycle==CycleType.CADCM130 or cycle==CycleType.CADCM150
         or cycle==CycleType.CADC130 or cycle==CycleType.CADC150 then fileNames[4]
-        else
+           else
          "NoName";
 public
   Modelica.Blocks.Math.Gain from_kmh(final k=conversionFactor)

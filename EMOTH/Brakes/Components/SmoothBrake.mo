@@ -2,9 +2,11 @@ within EMOTH.Brakes.Components;
 model SmoothBrake
   "Brake without a locked state: friction torque depends smoothly on speed"
   extends Modelica.Mechanics.Rotational.Interfaces.PartialElementaryTwoFlangesAndSupport2;
-  parameter Real cgeo = 1 "Geometry constant, as in the MSL Brake";
-  parameter Real fn_max = 0 "Maximum normal force, as in the MSL Brake";
-  parameter Real mu = 0.5 "Friction coefficient (the default of the MSL Brake)";
+  parameter Modelica.Units.SI.Distance cgeo = 1
+    "Geometry constant, as in the MSL Brake";
+  parameter Modelica.Units.SI.Force fn_max = 0
+    "Maximum normal force, as in the MSL Brake";
+  parameter Modelica.Units.SI.CoefficientOfFriction mu = 0.5 "Friction coefficient";
   parameter Modelica.Units.SI.AngularVelocity w0=1
     "Speed below which the friction torque is reduced towards zero"
     annotation (Dialog(tab="Advanced"));

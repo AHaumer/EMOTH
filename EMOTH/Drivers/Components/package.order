@@ -1,6 +1,9 @@
 CycleType
 SpeedConversion
 LinearEnergyConsumption
+EnergyConsumption_kWh_km
+to_kWh_km
+from_kWh_km
 SplitPI
 RecuperationController
 EnergyConsumption
