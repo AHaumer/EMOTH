@@ -5,8 +5,8 @@ class License "Copyright and License"
     Documentation(info="<html>
 <h4>Copyright and License (BSD 3-Clause)</h4>
 <p>
-&copy; 2016-2021 <a HREF=\"https://www.oth-regensburg.de/en/faculties/electrical-engineering-and-information-technology.html\">OTH Regensburg, Faculty of Electrical Engineering and Information Technology</a>,
-Alexander Grimm and Anton Haumer.
+Copyright &copy; Prof. Anton Haumer and Alexander Grimm @ 
+<a HREF=\"https://elektro-informationstechnik.oth-regensburg.de/en/\">OTH Regensburg, Faculty of Electrical Engineering and Information Technology</a>. All rights reserved.
 </p>
 <p>
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
